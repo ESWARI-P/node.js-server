@@ -1,7 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>* {
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -50,7 +47,6 @@ nav a {
     color: #b8bfcc;
     text-decoration: none;
     font-size: 14px;
-
     transition: 0.3s;
 }
 
@@ -296,120 +292,3 @@ footer {
     }
 
 }
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Future Tech Hub</title>
-
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-    <!-- Navigation -->
-    <header>
-        <div class="logo">TECH<span>HUB</span></div>
-
-        <nav>
-            <a href="/">Home</a>
-            <a href="#technologies">Technologies</a>
-            <a href="#about">About</a>
-        </nav>
-    </header>
-
-
-    <!-- Hero Section -->
-    <section class="hero">
-
-        <div class="hero-content">
-
-            <p class="small-title">WELCOME TO THE DIGITAL WORLD</p>
-
-            <h1>Build. <span>Connect.</span> Innovate.</h1>
-
-            <p class="description">
-                Exploring modern web technologies and building
-                simple ideas into powerful digital experiences.
-            </p>
-
-            <a href="#technologies" class="button">
-                Explore Technologies →
-            </a>
-
-        </div>
-
-        <div class="circle">
-            <div class="circle-text">CODE</div>
-        </div>
-
-    </section>
-
-
-    <!-- Technologies -->
-    <section id="technologies" class="technologies">
-
-        <p class="section-title">WHAT WE USE</p>
-
-        <h2>Modern Technologies</h2>
-
-        <div class="cards">
-
-            <div class="card">
-                <div class="icon">🌐</div>
-                <h3>HTML</h3>
-                <p>
-                    Creating clean and meaningful
-                    structures for modern websites.
-                </p>
-            </div>
-
-            <div class="card">
-                <div class="icon">🎨</div>
-                <h3>CSS</h3>
-                <p>
-                    Designing beautiful, responsive
-                    and user-friendly interfaces.
-                </p>
-            </div>
-
-            <div class="card">
-                <div class="icon">⚡</div>
-                <h3>Node.js</h3>
-                <p>
-                    Connecting web pages with a
-                    powerful server-side environment.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- About -->
-    <section id="about" class="about">
-
-        <div>
-            <p class="section-title">ABOUT THE PROJECT</p>
-
-            <h2>From Browser<br>To Server.</h2>
-        </div>
-
-        <p>
-            This website is created using HTML and CSS
-            and served through a Node.js HTTP server.
-            A simple project that demonstrates how a
-            frontend page connects with a backend server.
-        </p>
-
-    </section>
-
-
-    <!-- Footer -->
-    <footer>
-        <p>⚡ Powered by Node.js | Future Tech Hub</p>
-    </footer>
-
-</body>
-
-</html>

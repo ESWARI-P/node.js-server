@@ -4,11 +4,13 @@ const path = require("path");
 
 const server = http.createServer((req, res) => {
 
-    let filePath = path.join(
-        __dirname,
-        "public",
-        req.url === "/" ? "index.html" : req.url
-    );
+    let filePath;
+
+    if (req.url === "/") {
+        filePath = path.join(__dirname, "index.html");
+    } else {
+        filePath = path.join(__dirname, req.url);
+    }
 
     const ext = path.extname(filePath);
 
@@ -21,12 +23,18 @@ const server = http.createServer((req, res) => {
     fs.readFile(filePath, (err, content) => {
 
         if (err) {
-            res.writeHead(404, { "Content-Type": "text/html" });
+            res.writeHead(404, {
+                "Content-Type": "text/html"
+            });
+
             res.end("<h1>404 - Page Not Found</h1>");
             return;
         }
 
-        res.writeHead(200, { "Content-Type": contentType });
+        res.writeHead(200, {
+            "Content-Type": contentType
+        });
+
         res.end(content);
     });
 
