@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080b14;
+    color: white;
+}
+
+
+/* Navigation */
+
+header {
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 8%;
+
+    border-bottom: 1px solid #202534;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #00e5ff;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: #b8bfcc;
+    text-decoration: none;
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+
+/* Hero */
+
+.hero {
+    min-height: 570px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 70px 10%;
+
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.small-title,
+.section-title {
+    color: #00e5ff;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 70px;
+    line-height: 1.05;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #00e5ff;
+}
+
+.description {
+    color: #9da5b5;
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 500px;
+}
+
+.button {
+    display: inline-block;
+
+    margin-top: 30px;
+
+    padding: 14px 24px;
+
+    border: 1px solid #00e5ff;
+    border-radius: 30px;
+
+    color: white;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #00e5ff;
+    color: #080b14;
+}
+
+
+/* Circle */
+
+.circle {
+    width: 300px;
+    height: 300px;
+
+    border-radius: 50%;
+
+    border: 1px solid #00e5ff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow:
+        0 0 40px rgba(0, 229, 255, 0.15),
+        inset 0 0 40px rgba(0, 229, 255, 0.08);
+
+    position: relative;
+}
+
+.circle::before {
+    content: "";
+
+    position: absolute;
+
+    width: 210px;
+    height: 210px;
+
+    border-radius: 50%;
+
+    border: 1px dashed #526170;
+}
+
+.circle-text {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 8px;
+    color: #00e5ff;
+}
+
+
+/* Technologies */
+
+.technologies {
+    padding: 90px 10%;
+    background: #0d111c;
+}
+
+.technologies h2 {
+    font-size: 40px;
+    margin: 15px 0 40px;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+}
+
+.card {
+    flex: 1;
+
+    padding: 30px;
+
+    background: #111725;
+
+    border: 1px solid #202a3b;
+
+    border-radius: 15px;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #00e5ff;
+}
+
+.icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #8f98a9;
+    line-height: 1.6;
+}
+
+
+/* About */
+
+.about {
+    padding: 90px 10%;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.about h2 {
+    font-size: 45px;
+    margin-top: 15px;
+}
+
+.about > p {
+    max-width: 500px;
+
+    color: #9da5b5;
+
+    line-height: 1.8;
+
+    padding-top: 20px;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+
+    padding: 25px;
+
+    border-top: 1px solid #202534;
+
+    color: #697386;
+
+    font-size: 13px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 800px) {
+
+    nav {
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 60px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .description {
+        margin: auto;
+    }
+
+    .circle {
+        width: 220px;
+        height: 220px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .about {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Future Tech Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">TECH<span>HUB</span></div>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#technologies">Technologies</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="small-title">WELCOME TO THE DIGITAL WORLD</p>
+
+            <h1>Build. <span>Connect.</span> Innovate.</h1>
+
+            <p class="description">
+                Exploring modern web technologies and building
+                simple ideas into powerful digital experiences.
+            </p>
+
+            <a href="#technologies" class="button">
+                Explore Technologies →
+            </a>
+
+        </div>
+
+        <div class="circle">
+            <div class="circle-text">CODE</div>
+        </div>
+
+    </section>
+
+
+    <!-- Technologies -->
+    <section id="technologies" class="technologies">
+
+        <p class="section-title">WHAT WE USE</p>
+
+        <h2>Modern Technologies</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="icon">🌐</div>
+                <h3>HTML</h3>
+                <p>
+                    Creating clean and meaningful
+                    structures for modern websites.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎨</div>
+                <h3>CSS</h3>
+                <p>
+                    Designing beautiful, responsive
+                    and user-friendly interfaces.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">⚡</div>
+                <h3>Node.js</h3>
+                <p>
+                    Connecting web pages with a
+                    powerful server-side environment.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section id="about" class="about">
+
+        <div>
+            <p class="section-title">ABOUT THE PROJECT</p>
+
+            <h2>From Browser<br>To Server.</h2>
+        </div>
+
+        <p>
+            This website is created using HTML and CSS
+            and served through a Node.js HTTP server.
+            A simple project that demonstrates how a
+            frontend page connects with a backend server.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>⚡ Powered by Node.js | Future Tech Hub</p>
+    </footer>
+
+</body>
+
+</html>
